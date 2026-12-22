@@ -1,6 +1,8 @@
-# DevOps Capstone Template
+# Accounts API · DevOps capstone
 
-![Build Status](https://github.com/JumanaBaharul/<REPOSITORY>/actions/workflows/<WORKFLOW_FILE>/badge.svg)
+A Flask service for account records with PostgreSQL persistence, automated tests and a Tekton pipeline.
+
+[Routes](service/routes.py) · [API tests](tests/test_routes.py) · [CI workflow](.github/workflows/ci-build.yaml) · [Tekton pipeline](tekton/pipeline.yaml)
 
 ![Build Status](https://github.com/JumanaBaharul/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
 
@@ -8,12 +10,6 @@
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
 
 This repository contains the starter code for the project in [**IBM-CD0285EN-SkillsNetwork DevOps Capstone Project**](https://www.coursera.org/learn/devops-capstone-project?specialization=devops-and-software-engineering) which is part of the [**IBM DevOps and Software Engineering Professional Certificate**](https://www.coursera.org/professional-certificates/devops-and-software-engineering)
-
-## Usage
-
-You should use this template to start your DevOps Capstone project. It contains all of the code that you will need to get started.
-
-Do Not fork this code! It is meant to be used by pressing the  <span style=color:white;background:green>**Use this Template**</span> button in GitHub. This will copy the code to your own repository with no connection back to the original repository like a fork would. This is what you want.
 
 ## Development Environment
 
@@ -94,7 +90,7 @@ The Account model contains the following fields:
 | phone_number | String(32) | True |
 | date_joined | Date | False |
 
-## Your Task
+## Original coursework requirements
 
 Complete this microservice by implementing REST API's for `READ`, `UPDATE`, `DELETE`, and `LIST` while maintaining **95%** code coverage. In true **Test Driven Development** fashion, first write tests for the code you "wish you had", and then write the code to make them pass.
 
